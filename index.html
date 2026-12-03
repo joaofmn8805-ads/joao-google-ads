@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>João Ferreira · Gestão de Google Ads em São Paulo</title>
+<meta name="description" content="Gestor de Google Ads certificado. Coloco advogados, prestadores de serviço e clínicas no topo do Google para quem já procura o serviço. Diagnóstico gratuito.">
+<meta property="og:title" content="João Ferreira · Gestão de Google Ads">
+<meta property="og:description" content="Seu negócio no topo do Google para quem já está procurando seu serviço. Diagnóstico gratuito.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0d'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23b8f5d0' text-anchor='middle'%3EJF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#0d0d0d;--mut:#555;--line:#e6e6e6;--mint:#b8f5d0;--deep:#0d0d0d;--soft:#f6f7f6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.price{font-family:"Space Grotesk",Inter,sans-serif}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(5vw,18px)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font-weight:700;font-size:19px;text-decoration:none;margin-right:auto}
+.logo span{color:#2d9d63}
+.nav nav{display:flex;gap:20px;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--mut)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid var(--ink);cursor:pointer}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.light{background:transparent;color:var(--ink)}
+.btn.sm{min-height:40px;padding:0 16px;font-size:15px}
+.hero{background:var(--mint)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-block:clamp(48px,8vw,96px)}
+.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.04;margin:0 0 18px;text-wrap:balance}
+.hero p{font-size:19px;margin:0 0 28px;max-width:34em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.serp{background:#fff;border-radius:18px;padding:22px;box-shadow:0 24px 60px rgba(13,13,13,.15)}
+.serp .q{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:24px;padding:10px 16px;font-size:15px;color:var(--mut);margin-bottom:18px}
+.serp .q svg{flex:none}
+.res{padding:12px 0;border-top:1px solid var(--line)}
+.res:first-of-type{border-top:0}
+.res small{font-size:13px;color:var(--mut)}
+.res b{display:block;color:#1a4fd6;font-size:17px;font-weight:600;line-height:1.3}
+.res .ad{font-weight:700;color:var(--ink)}
+.res.you{background:var(--soft);margin:0 -12px;padding:12px;border-radius:12px;outline:2px solid #2d9d63}
+.res.dim{opacity:.45}
+section{padding-block:clamp(56px,8vw,96px)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+.lead{color:var(--mut);max-width:40em;margin:0 0 36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.card h3{font-size:21px;margin:0 0 8px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+.creds{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px;font-size:15px;font-weight:500}
+.creds span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#2d9d63;margin-right:8px}
+.alt{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff;display:flex;flex-direction:column}
+.plan.hot{border:2px solid var(--ink);position:relative}
+.plan.hot::before{content:"Mais escolhido";position:absolute;top:-13px;left:24px;background:var(--mint);font-size:13px;font-weight:600;padding:3px 12px;border-radius:12px}
+.plan h3{margin:0 0 6px;font-size:22px}
+.price{font-size:38px;font-weight:700;line-height:1.1}
+.price small{font-size:16px;font-weight:500;color:var(--mut)}
+.setup{font-size:14px;color:var(--mut);margin:4px 0 18px}
+.plan ul{margin:0 0 22px;padding:0;list-style:none;font-size:15px;flex:1}
+.plan li{padding:7px 0 7px 26px;border-top:1px solid var(--line);position:relative}
+.plan li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:6px;border-left:2px solid #2d9d63;border-bottom:2px solid #2d9d63;transform:rotate(-45deg)}
+.note{font-size:15px;color:var(--mut);margin-top:22px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{counter-increment:s}
+.step::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--mint);font:700 18px "Space Grotesk",sans-serif;margin-bottom:12px}
+.step h3{font-size:18px;margin:0 0 6px}
+.step p{margin:0;color:var(--mut);font-size:15px}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{font-weight:600;cursor:pointer;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--mut);max-width:46em}
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#cfcfcf}
+.contact .btn.dark{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.clist{list-style:none;margin:0;padding:0;font-size:16px}
+.clist li{padding:12px 0;border-top:1px solid #2a2a2a}
+.clist a{color:var(--mint)}
+footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;border-top:1px solid #2a2a2a}
+:focus-visible{outline:3px solid #2d9d63;outline-offset:3px}
+@media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:1fr}.grid3,.plans{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.nav nav{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.ctas .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#topo">João Ferreira<span> · Google Ads</span></a>
+    <nav aria-label="Menu"><a href="#para-quem">Para quem</a><a href="#pacotes">Pacotes</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="btn dark sm" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <h1>Seu negócio no topo do Google para quem já está procurando seu serviço.</h1>
+      <p>Sou João Ferreira, gestor de Google Ads certificado. Crio e gerencio anúncios para advogados, prestadores de serviço e clínicas em São Paulo, com relatório claro todo mês.</p>
+      <div class="ctas">
+        <a class="btn dark" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Pedir diagnóstico gratuito</a>
+        <a class="btn light" href="#pacotes">Ver pacotes e preços</a>
+      </div>
+    </div>
+    <div class="serp" aria-hidden="true">
+      <div class="q"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>advogado trabalhista zona leste</div>
+      <div class="res you"><small><span class="ad">Patrocinado</span> · seusite.com.br</small><b>Advogado Trabalhista na Zona Leste · Fale pelo WhatsApp</b><small>Rescisão, horas extras e acidente de trabalho. Atendimento online e presencial.</small></div>
+      <div class="res dim"><small>concorrente.com.br</small><b>Escritório de advocacia em São Paulo</b></div>
+      <div class="res dim"><small>outrosite.com</small><b>Direito do trabalho: saiba seus direitos</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="para-quem">
+  <div class="wrap">
+    <h2>Para quem eu trabalho</h2>
+    <p class="lead">Negócios locais em que um único cliente novo já paga o investimento do mês.</p>
+    <div class="grid3">
+      <div class="card"><h3>Advogados</h3><p>Trabalhista, previdenciário e família. Anúncios sóbrios, dentro das regras de publicidade da OAB (Provimento 205/2021), para quem busca um advogado na sua região.</p></div>
+      <div class="card"><h3>Prestadores de serviço</h3><p>Ar-condicionado, dedetização, eletricista e reformas. Seu telefone e WhatsApp no topo quando o cliente precisa do serviço agora.</p></div>
+      <div class="card"><h3>Clínicas odontológicas</h3><p>Implante, ortodontia e estética. Uma página por tratamento e anúncios para pacientes da região da clínica, respeitando o código de ética da odontologia.</p></div>
+    </div>
+    <div class="creds"><span>Certificado em Google Ads</span><span>Atende contas de anunciantes do Google Ads todos os dias</span><span>A conta fica no seu nome, sempre</span></div>
+  </div>
+</section>
+
+<section id="pacotes" class="alt">
+  <div class="wrap">
+    <h2>Pacotes e preços</h2>
+    <p class="lead">Preço fixo, sem surpresa. A verba dos anúncios é paga por você direto ao Google, no seu cartão, e não passa por mim.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Essencial</h3>
+        <div class="price">R$ 600<small>/mês</small></div>
+        <div class="setup">Implantação: R$ 400 (uma vez)</div>
+        <ul><li>1 campanha de Pesquisa no Google</li><li>Rastreamento de ligações, WhatsApp e formulários</li><li>Palavras-chave e lista de termos negativos</li><li>Otimização toda semana</li><li>Relatório mensal automático</li></ul>
+        <a class="btn light" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Essencial" target="_blank" rel="noopener">Quero o Essencial</a>
+      </div>
+      <div class="plan hot">
+        <h3>Completo</h3>
+        <div class="price">R$ 800<small>/mês</small></div>
+        <div class="setup">Implantação: R$ 1.200 (uma vez)</div>
+        <ul><li>Tudo do Essencial</li><li>Landing page feita para o anúncio</li><li>Botões de ligação e WhatsApp nos anúncios</li><li>Reunião mensal de resultados</li></ul>
+        <a class="btn dark" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Completo" target="_blank" rel="noopener">Quero o Completo</a>
+      </div>
+      <div class="plan">
+        <h3>Site + Ads</h3>
+        <div class="price">R$ 950<small>/mês</small></div>
+        <div class="setup">Implantação: R$ 2.000 (uma vez)</div>
+        <ul><li>Tudo do Completo</li><li>Site de até 5 páginas</li><li>Hospedagem e manutenção do site</li><li>Ideal para quem ainda não tem site</li></ul>
+        <a class="btn light" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Site%20%2B%20Ads" target="_blank" rel="noopener">Quero Site + Ads</a>
+      </div>
+    </div>
+    <p class="note">Verba recomendada para os anúncios: a partir de R$ 1.000 por mês. Contrato mínimo de 3 meses, depois cancelamento com 30 dias de aviso.</p>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="lead">Da primeira conversa aos anúncios no ar em cerca de 7 dias úteis.</p>
+    <div class="steps">
+      <div class="step"><h3>Diagnóstico gratuito</h3><p>Levanto quantas pessoas buscam seu serviço na sua região, quanto custa o clique e quem já anuncia.</p></div>
+      <div class="step"><h3>Proposta</h3><p>Você recebe o plano por escrito: campanhas, verba sugerida, metas e riscos.</p></div>
+      <div class="step"><h3>Implantação</h3><p>Conta no seu nome, rastreamento instalado e anúncios aprovados por você antes de entrar no ar.</p></div>
+      <div class="step"><h3>Otimização</h3><p>Ajustes toda semana e um relatório por mês com contatos gerados e custo por contato.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" class="alt faq">
+  <div class="wrap">
+    <h2>Dúvidas frequentes</h2>
+    <details><summary>Quanto preciso investir nos anúncios?</summary><p>Recomendo a partir de R$ 1.000 por mês, pagos direto ao Google. Com menos que isso, o anúncio aparece pouco e o resultado demora. No diagnóstico eu mostro quanto custa o clique no seu ramo e na sua região.</p></details>
+    <details><summary>Em quanto tempo aparecem resultados?</summary><p>Os anúncios aparecem no mesmo dia em que são aprovados. O primeiro mês é de aprendizado; os resultados costumam ficar estáveis a partir do segundo ou terceiro mês.</p></details>
+    <details><summary>Você garante resultado?</summary><p>Não. Ninguém pode garantir resultado em Google Ads, e desconfie de quem garante. O que eu garanto é trabalho semanal, transparência e números reais no relatório.</p></details>
+    <details><summary>Preciso ter site?</summary><p>Ajuda muito. Se você não tiver, o pacote Site + Ads inclui um site de até 5 páginas. Se já tiver, avalio se ele está pronto para receber os anúncios.</p></details>
+    <details><summary>A conta do Google Ads fica em nome de quem?</summary><p>Sempre no seu. Eu gerencio pela minha conta de administrador, e se um dia pararmos de trabalhar juntos, todo o histórico continua com você.</p></details>
+    <details><summary>Advogado pode anunciar no Google?</summary><p>Pode. A OAB permite o uso do Google Ads, desde que o anúncio seja sóbrio e informativo, sem promessa de resultado. Os textos seguem o Provimento 205/2021.</p></details>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <div class="wrap">
+    <div>
+      <h2>Vamos ver quanto o Google pode trazer para o seu negócio?</h2>
+      <p>Me conte seu ramo e sua região. Em até 1 dia útil eu te mando um diagnóstico gratuito, sem compromisso.</p>
+      <a class="btn dark" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Pedir diagnóstico pelo WhatsApp</a>
+    </div>
+    <ul class="clist">
+      <li>WhatsApp: <a href="https://wa.me/5511948621878" target="_blank" rel="noopener">(11) 94862-1878</a></li>
+      <li>E-mail: <a href="mailto:joaof8804@gmail.com">joaof8804@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/joao-ferreira-maciel" target="_blank" rel="noopener">joao-ferreira-maciel</a></li>
+      <li>Atendimento em São Paulo e online</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">João Ferreira · Gestão de Google Ads · São Paulo</div></footer>
+</body>
+</html>
