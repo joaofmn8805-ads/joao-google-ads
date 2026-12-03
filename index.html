@@ -8,6 +8,7 @@
 <meta property="og:title" content="João Ferreira · Gestão de Google Ads">
 <meta property="og:description" content="Seu negócio no topo do Google para quem já está procurando seu serviço. Diagnóstico gratuito.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="foto-joao.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0d'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23b8f5d0' text-anchor='middle'%3EJF%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -34,6 +35,9 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
 .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-block:clamp(48px,8vw,96px)}
 .hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.04;margin:0 0 18px;text-wrap:balance}
 .hero p{font-size:19px;margin:0 0 28px;max-width:34em}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.me img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 18px rgba(13,13,13,.18)}
+.me b{display:block;font-size:17px}.me span{font-size:15px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .serp{background:#fff;border-radius:18px;padding:22px;box-shadow:0 24px 60px rgba(13,13,13,.15)}
 .serp .q{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:24px;padding:10px 16px;font-size:15px;color:var(--mut);margin-bottom:18px}
@@ -106,6 +110,7 @@ footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;b
 <section class="hero" aria-label="Apresentação">
   <div class="wrap">
     <div>
+      <div class="me"><img src="foto-joao.jpg" alt="Foto de João Ferreira" width="72" height="72"><div><b>João Ferreira</b><span>Gestor de Google Ads certificado</span></div></div>
       <h1>Seu negócio no topo do Google para quem já está procurando seu serviço.</h1>
       <p>Sou João Ferreira, gestor de Google Ads certificado. Crio e gerencio anúncios para advogados, prestadores de serviço e clínicas em São Paulo, com relatório claro todo mês.</p>
       <div class="ctas">
