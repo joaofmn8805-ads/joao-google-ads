@@ -9,101 +9,123 @@
 <meta property="og:description" content="Seu negócio no topo do Google para quem já está procurando seu serviço. Diagnóstico gratuito.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="foto-joao.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0d'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23b8f5d0' text-anchor='middle'%3EJF%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234285F4'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' fill='%23fff' text-anchor='middle'%3EJF%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--ink:#0d0d0d;--mut:#555;--line:#e6e6e6;--mint:#b8f5d0;--deep:#0d0d0d;--soft:#f6f7f6}
+:root{--blue:#4285F4;--blueD:#1a5fd0;--yellow:#FBBC04;--green:#34A853;--red:#EA4335;--ink:#1f2430;--mut:#5f6472;--line:#e4e7ee;--soft:#f4f7fd}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.logo,.price{font-family:"Space Grotesk",Inter,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.price,.big{font-family:Outfit,Inter,sans-serif}
 a{color:inherit}
-.wrap{max-width:1140px;margin:0 auto;padding:0 max(5vw,18px)}
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:20px;min-height:64px}
-.logo{font-weight:700;font-size:19px;text-decoration:none;margin-right:auto}
-.logo span{color:#2d9d63}
-.nav nav{display:flex;gap:20px;font-size:15px}
-.nav nav a{text-decoration:none;color:var(--mut)}
-.nav nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid var(--ink);cursor:pointer}
-.btn.dark{background:var(--ink);color:#fff}
-.btn.light{background:transparent;color:var(--ink)}
-.btn.sm{min-height:40px;padding:0 16px;font-size:15px}
-.hero{background:var(--mint)}
-.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-block:clamp(48px,8vw,96px)}
-.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.04;margin:0 0 18px;text-wrap:balance}
-.hero p{font-size:19px;margin:0 0 28px;max-width:34em}
-.me{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.me img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 18px rgba(13,13,13,.18)}
-.me b{display:block;font-size:17px}.me span{font-size:15px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(5vw,18px)}
+/* topo */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;margin-right:auto}
+.dots{display:inline-flex;gap:4px}.dots i{width:10px;height:10px;border-radius:50%}
+.dots i:nth-child(1){background:var(--blue)}.dots i:nth-child(2){background:var(--yellow)}.dots i:nth-child(3){background:var(--green)}
+.nav nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;border:0;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px rgba(66,133,244,.35)}
+.btn.yellow{background:var(--yellow);color:var(--ink);box-shadow:0 10px 24px rgba(251,188,4,.35)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--line)}
+.btn.sm{min-height:42px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef4ff 0%,#fff 55%)}
+.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--yellow);opacity:.18;right:-140px;top:-180px}
+.hero::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--green);opacity:.12;left:-120px;bottom:-140px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;padding-block:clamp(48px,7vw,96px)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--blueD);margin-bottom:20px;box-shadow:0 4px 12px rgba(31,36,48,.06)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.hero h1{font-size:clamp(38px,5.6vw,62px);line-height:1.02;margin:0 0 20px;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p{font-size:19px;color:var(--mut);margin:0 0 30px;max-width:33em}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.serp{background:#fff;border-radius:18px;padding:22px;box-shadow:0 24px 60px rgba(13,13,13,.15)}
-.serp .q{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:24px;padding:10px 16px;font-size:15px;color:var(--mut);margin-bottom:18px}
-.serp .q svg{flex:none}
-.res{padding:12px 0;border-top:1px solid var(--line)}
-.res:first-of-type{border-top:0}
-.res small{font-size:13px;color:var(--mut)}
-.res b{display:block;color:#1a4fd6;font-size:17px;font-weight:600;line-height:1.3}
-.res .ad{font-weight:700;color:var(--ink)}
-.res.you{background:var(--soft);margin:0 -12px;padding:12px;border-radius:12px;outline:2px solid #2d9d63}
-.res.dim{opacity:.45}
-section{padding-block:clamp(56px,8vw,96px)}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
-.lead{color:var(--mut);max-width:40em;margin:0 0 36px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
-.card h3{font-size:21px;margin:0 0 8px}
-.card p{margin:0;color:var(--mut);font-size:16px}
-.ch{font-size:18px;margin:36px 0 -14px}
-.creds{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px;font-size:15px;font-weight:500}
-.creds span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#2d9d63;margin-right:8px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--mut)}
+.trust span{display:flex;align-items:center;gap:6px}
+.trust svg{flex:none}
+/* foto + cartões */
+.visual{position:relative;justify-self:center;width:min(440px,100%);aspect-ratio:1}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--blue) 0 33%,var(--yellow) 0 66%,var(--green) 0 100%);padding:10px}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:8px solid #fff;display:block;background:#f0eaee}
+.float{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 16px 36px rgba(31,36,48,.16);font-size:14px;line-height:1.3}
+.float b{display:block;font-family:Outfit,sans-serif;font-size:22px}
+.f1{left:-28px;top:16%}.f1 b{color:var(--blue)}
+.f2{right:-24px;bottom:12%}.f2 b{color:var(--green)}
+.f3{right:4%;top:2%;display:flex;align-items:center;gap:8px;font-weight:600}
+.f3 i{width:10px;height:10px;border-radius:50%;background:var(--yellow)}
+/* seções */
+section{padding-block:clamp(60px,8vw,100px)}
+.kicker{font-weight:600;color:var(--blue);margin:0 0 8px;font-size:15px}
+h2{font-size:clamp(30px,3.8vw,44px);line-height:1.08;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.lead{color:var(--mut);max-width:40em;margin:0 0 40px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{border-radius:22px;padding:28px;color:#fff;position:relative;overflow:hidden}
+.card.c1{background:var(--blue)}.card.c2{background:var(--yellow);color:var(--ink)}.card.c3{background:var(--green)}
+.card::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.15);right:-50px;bottom:-60px}
+.card .ic{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card h3{font-size:24px;margin:0 0 8px}
+.card p{margin:0;font-size:16px;opacity:.95;position:relative;z-index:1}
+.certs{margin-top:48px;display:grid;grid-template-columns:auto 1fr;gap:20px 28px;align-items:center;background:var(--soft);border-radius:22px;padding:26px 30px}
+.certs h3{margin:0;font-size:20px}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.badge i{width:10px;height:10px;border-radius:50%}
+/* pacotes */
 .alt{background:var(--soft)}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
-.plan{border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff;display:flex;flex-direction:column}
-.plan.hot{border:2px solid var(--ink);position:relative}
-.plan.hot::before{content:"Mais escolhido";position:absolute;top:-13px;left:24px;background:var(--mint);font-size:13px;font-weight:600;padding:3px 12px;border-radius:12px}
-.plan h3{margin:0 0 6px;font-size:22px}
-.price{font-size:38px;font-weight:700;line-height:1.1}
-.price small{font-size:16px;font-weight:500;color:var(--mut)}
-.setup{font-size:14px;color:var(--mut);margin:4px 0 18px}
-.plan ul{margin:0 0 22px;padding:0;list-style:none;font-size:15px;flex:1}
-.plan li{padding:7px 0 7px 26px;border-top:1px solid var(--line);position:relative}
-.plan li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:6px;border-left:2px solid #2d9d63;border-bottom:2px solid #2d9d63;transform:rotate(-45deg)}
-.note{font-size:15px;color:var(--mut);margin-top:22px}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
-.step{counter-increment:s}
-.step::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--mint);font:700 18px "Space Grotesk",sans-serif;margin-bottom:12px}
-.step h3{font-size:18px;margin:0 0 6px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px;display:flex;flex-direction:column;border:1px solid var(--line);position:relative}
+.plan .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.p1 .tag{background:#e8f0fe;color:var(--blueD)}.p2 .tag{background:#fef3c7;color:#8a6200}.p3 .tag{background:#e6f4ea;color:#1e7a3a}
+.plan.p2{border:3px solid var(--yellow);transform:translateY(-10px);box-shadow:0 24px 48px rgba(251,188,4,.22)}
+.plan h3{margin:0 0 4px;font-size:26px}
+.price{font-size:44px;font-weight:800;line-height:1.05}
+.price small{font-size:17px;font-weight:500;color:var(--mut)}
+.setup{font-size:14px;color:var(--mut);margin:6px 0 20px}
+.plan ul{margin:0 0 24px;padding:0;list-style:none;font-size:15px;flex:1}
+.plan li{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.plan li svg{flex:none;margin-top:4px}
+.note{font-size:15px;color:var(--mut);margin-top:26px;text-align:center}
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
+.step::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;color:#fff;font:800 20px Outfit,sans-serif;margin-bottom:14px;background:var(--blue)}
+.step:nth-child(2)::before{background:var(--red)}.step:nth-child(3)::before{background:var(--yellow);color:var(--ink)}.step:nth-child(4)::before{background:var(--green)}
+.step h3{font-size:19px;margin:0 0 6px}
 .step p{margin:0;color:var(--mut);font-size:15px}
-.faq details{border-top:1px solid var(--line);padding:16px 0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
+/* dúvidas */
+.faq .wrap{max-width:860px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
 .faq summary{font-weight:600;cursor:pointer;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::after{content:"+";font-size:24px;line-height:1}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--blue)}
 .faq details[open] summary::after{content:"–"}
-.faq p{margin:10px 0 0;color:var(--mut);max-width:46em}
-.contact{background:var(--deep);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
-.contact h2{color:#fff}
-.contact p{color:#cfcfcf}
-.contact .btn.dark{background:var(--mint);color:var(--ink);border-color:var(--mint)}
-.clist{list-style:none;margin:0;padding:0;font-size:16px}
-.clist li{padding:12px 0;border-top:1px solid #2a2a2a}
-.clist a{color:var(--mint)}
-footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;border-top:1px solid #2a2a2a}
-:focus-visible{outline:3px solid #2d9d63;outline-offset:3px}
-@media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:1fr}.grid3,.plans{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.nav nav{display:none}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}.ctas .btn{flex:1 1 100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.faq p{margin:10px 0 0;color:var(--mut)}
+/* contato */
+.contact{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--yellow);opacity:.25;right:-120px;top:-160px}
+.contact .wrap{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}
+.contact h2{color:#fff}.contact p{color:#e3ecfd}
+.clist{list-style:none;margin:0;padding:22px 26px;background:rgba(255,255,255,.12);border-radius:22px;font-size:16px}
+.clist li{padding:10px 0;border-top:1px solid rgba(255,255,255,.2)}.clist li:first-child{border-top:0}
+.clist a{color:#fff;font-weight:600}
+footer{background:#163a7a;color:#b9c9ea;font-size:14px;padding:22px 0}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+@media(max-width:920px){.hero .wrap,.contact .wrap{grid-template-columns:1fr}.visual{width:min(340px,82%);margin-top:10px}.grid3,.plans{grid-template-columns:1fr}.plan.p2{transform:none}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.nav nav{display:none}.certs{grid-template-columns:1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.ctas .btn{flex:1 1 100%}.f1{left:-8px}.f2{right:-8px}.float b{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#topo">João Ferreira<span> · Google Ads</span></a>
+    <a class="logo" href="#topo"><span class="dots"><i></i><i></i><i></i></span>João Ferreira</a>
     <nav aria-label="Menu"><a href="#para-quem">Para quem</a><a href="#pacotes">Pacotes</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
-    <a class="btn dark sm" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn blue sm" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Falar no WhatsApp</a>
   </div>
 </header>
 
@@ -111,63 +133,95 @@ footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;b
 <section class="hero" aria-label="Apresentação">
   <div class="wrap">
     <div>
-      <div class="me"><img src="foto-joao.jpg" alt="Foto de João Ferreira" width="72" height="72"><div><b>João Ferreira</b><span>Gestor de Google Ads certificado</span></div></div>
-      <h1>Seu negócio no topo do Google para quem já está procurando seu serviço.</h1>
-      <p>Sou João Ferreira, gestor de Google Ads certificado. Crio e gerencio anúncios para advogados, prestadores de serviço e clínicas em São Paulo, com relatório claro todo mês.</p>
+      <div class="pill"><b></b>Gestor de Google Ads certificado</div>
+      <h1>Seu negócio <em>no topo do Google</em> para quem já está procurando você.</h1>
+      <p>Sou João Ferreira. Crio e gerencio anúncios no Google para advogados, prestadores de serviço e clínicas em São Paulo, com relatório claro todo mês.</p>
       <div class="ctas">
-        <a class="btn dark" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Pedir diagnóstico gratuito</a>
-        <a class="btn light" href="#pacotes">Ver pacotes e preços</a>
+        <a class="btn yellow" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Quero meu diagnóstico grátis</a>
+        <a class="btn ghost" href="#pacotes">Ver pacotes e preços</a>
+      </div>
+      <div class="trust">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>3 certificações Google Ads</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Conta sempre no seu nome</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Relatório mensal</span>
       </div>
     </div>
-    <div class="serp" aria-hidden="true">
-      <div class="q"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>advogado trabalhista zona leste</div>
-      <div class="res you"><small><span class="ad">Patrocinado</span> · seusite.com.br</small><b>Advogado Trabalhista na Zona Leste · Fale pelo WhatsApp</b><small>Rescisão, horas extras e acidente de trabalho. Atendimento online e presencial.</small></div>
-      <div class="res dim"><small>concorrente.com.br</small><b>Escritório de advocacia em São Paulo</b></div>
-      <div class="res dim"><small>outrosite.com</small><b>Direito do trabalho: saiba seus direitos</b></div>
+    <div class="visual">
+      <div class="ring"><img src="foto-joao.jpg" alt="Foto de João Ferreira, gestor de Google Ads" width="440" height="440"></div>
+      <div class="float f1"><b>1º lugar</b>no Google para<br>quem busca seu serviço</div>
+      <div class="float f2"><b>WhatsApp</b>contatos direto<br>no seu celular</div>
+      <div class="float f3"><i></i>Diagnóstico grátis</div>
     </div>
   </div>
 </section>
 
 <section id="para-quem">
   <div class="wrap">
-    <h2>Para quem eu trabalho</h2>
-    <p class="lead">Negócios locais em que um único cliente novo já paga o investimento do mês.</p>
+    <p class="kicker">Para quem eu trabalho</p>
+    <h2>Negócios locais em que um cliente novo já paga o mês</h2>
+    <p class="lead">Foco em três ramos, para entender bem o seu cliente e o que ele digita no Google.</p>
     <div class="grid3">
-      <div class="card"><h3>Advogados</h3><p>Trabalhista, previdenciário e família. Anúncios sóbrios, dentro das regras de publicidade da OAB (Provimento 205/2021), para quem busca um advogado na sua região.</p></div>
-      <div class="card"><h3>Prestadores de serviço</h3><p>Ar-condicionado, dedetização, eletricista e reformas. Seu telefone e WhatsApp no topo quando o cliente precisa do serviço agora.</p></div>
-      <div class="card"><h3>Clínicas odontológicas</h3><p>Implante, ortodontia e estética. Uma página por tratamento e anúncios para pacientes da região da clínica, respeitando o código de ética da odontologia.</p></div>
+      <div class="card c1"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg></div><h3>Advogados</h3><p>Trabalhista, previdenciário e família. Anúncios sóbrios, dentro das regras de publicidade da OAB (Provimento 205/2021).</p></div>
+      <div class="card c2"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f2430" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Prestadores de serviço</h3><p>Ar-condicionado, dedetização, eletricista e reformas. Seu telefone no topo quando o cliente precisa agora.</p></div>
+      <div class="card c3"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 5 2 8 .4 2.5 1 5.5 2.5 5.5S9 18 10 16c.6-1.2 1.4-1.2 2 0 1 2 1 5 2.5 5s2.1-3 2.5-5.5c.5-3 2-5 2-8C19 5 17.5 3 15 3c-1.5 0-2 1-3 1S8.5 3 7 3z"/></svg></div><h3>Clínicas odontológicas</h3><p>Implante, ortodontia e estética. Uma página por tratamento e anúncios para pacientes da região.</p></div>
     </div>
-    <h3 class="ch">Certificações Google Ads (Skillshop)</h3>
-    <div class="creds"><span>Rede de Pesquisa do Google Ads</span><span>Métricas do Google Ads</span><span>Anúncios de alta performance com IA</span></div>
-    <div class="creds"><span>Atende contas de anunciantes do Google Ads todos os dias</span><span>A conta fica no seu nome, sempre</span></div>
+    <div class="certs">
+      <h3>Certificações Google Ads<br><small style="font-weight:500;color:var(--mut);font-size:14px">pelo Google Skillshop</small></h3>
+      <div class="badges">
+        <span class="badge"><i style="background:var(--blue)"></i>Rede de Pesquisa</span>
+        <span class="badge"><i style="background:var(--yellow)"></i>Métricas do Google Ads</span>
+        <span class="badge"><i style="background:var(--green)"></i>Anúncios de alta performance com IA</span>
+        <span class="badge"><i style="background:var(--red)"></i>Atende contas do Google Ads todos os dias</span>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="pacotes" class="alt">
   <div class="wrap">
-    <h2>Pacotes e preços</h2>
-    <p class="lead">Preço fixo, sem surpresa. A verba dos anúncios é paga por você direto ao Google, no seu cartão, e não passa por mim.</p>
+    <p class="kicker">Pacotes e preços</p>
+    <h2>Preço fixo, sem surpresa</h2>
+    <p class="lead">A verba dos anúncios é paga por você direto ao Google, no seu cartão, e não passa por mim.</p>
     <div class="plans">
-      <div class="plan">
+      <div class="plan p1">
+        <span class="tag">Para começar</span>
         <h3>Essencial</h3>
         <div class="price">R$ 600<small>/mês</small></div>
         <div class="setup">Implantação: R$ 400 (uma vez)</div>
-        <ul><li>1 campanha de Pesquisa no Google</li><li>Rastreamento de ligações, WhatsApp e formulários</li><li>Palavras-chave e lista de termos negativos</li><li>Otimização toda semana</li><li>Relatório mensal automático</li></ul>
-        <a class="btn light" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Essencial" target="_blank" rel="noopener">Quero o Essencial</a>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4285F4" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>1 campanha de Pesquisa no Google</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4285F4" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Rastreamento de ligações, WhatsApp e formulários</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4285F4" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Palavras-chave e lista de termos negativos</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4285F4" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Otimização toda semana</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4285F4" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Relatório mensal automático</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Essencial" target="_blank" rel="noopener">Quero o Essencial</a>
       </div>
-      <div class="plan hot">
+      <div class="plan p2">
+        <span class="tag">Mais escolhido</span>
         <h3>Completo</h3>
         <div class="price">R$ 800<small>/mês</small></div>
         <div class="setup">Implantação: R$ 1.200 (uma vez)</div>
-        <ul><li>Tudo do Essencial</li><li>Landing page feita para o anúncio</li><li>Botões de ligação e WhatsApp nos anúncios</li><li>Reunião mensal de resultados</li></ul>
-        <a class="btn dark" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Completo" target="_blank" rel="noopener">Quero o Completo</a>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e0a800" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Tudo do Essencial</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e0a800" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Landing page feita para o anúncio</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e0a800" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Botões de ligação e WhatsApp nos anúncios</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e0a800" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Reunião mensal de resultados</li>
+        </ul>
+        <a class="btn yellow" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Completo" target="_blank" rel="noopener">Quero o Completo</a>
       </div>
-      <div class="plan">
+      <div class="plan p3">
+        <span class="tag">Sem site ainda</span>
         <h3>Site + Ads</h3>
         <div class="price">R$ 950<small>/mês</small></div>
         <div class="setup">Implantação: R$ 2.000 (uma vez)</div>
-        <ul><li>Tudo do Completo</li><li>Site de até 5 páginas</li><li>Hospedagem e manutenção do site</li><li>Ideal para quem ainda não tem site</li></ul>
-        <a class="btn light" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Site%20%2B%20Ads" target="_blank" rel="noopener">Quero Site + Ads</a>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Tudo do Completo</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Site de até 5 páginas</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Hospedagem e manutenção do site</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Ideal para quem ainda não tem site</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20saber%20do%20pacote%20Site%20%2B%20Ads" target="_blank" rel="noopener">Quero Site + Ads</a>
       </div>
     </div>
     <p class="note">Verba recomendada para os anúncios: a partir de R$ 1.000 por mês. Contrato mínimo de 3 meses, depois cancelamento com 30 dias de aviso.</p>
@@ -176,20 +230,22 @@ footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;b
 
 <section id="como-funciona">
   <div class="wrap">
-    <h2>Como funciona</h2>
-    <p class="lead">Da primeira conversa aos anúncios no ar em cerca de 7 dias úteis.</p>
+    <p class="kicker">Como funciona</p>
+    <h2>Anúncios no ar em cerca de 7 dias úteis</h2>
+    <p class="lead">Você aprova cada etapa antes de qualquer centavo ser gasto.</p>
     <div class="steps">
-      <div class="step"><h3>Diagnóstico gratuito</h3><p>Levanto quantas pessoas buscam seu serviço na sua região, quanto custa o clique e quem já anuncia.</p></div>
-      <div class="step"><h3>Proposta</h3><p>Você recebe o plano por escrito: campanhas, verba sugerida, metas e riscos.</p></div>
-      <div class="step"><h3>Implantação</h3><p>Conta no seu nome, rastreamento instalado e anúncios aprovados por você antes de entrar no ar.</p></div>
-      <div class="step"><h3>Otimização</h3><p>Ajustes toda semana e um relatório por mês com contatos gerados e custo por contato.</p></div>
+      <div class="step"><h3>Diagnóstico grátis</h3><p>Quantas pessoas buscam seu serviço na sua região, quanto custa o clique e quem já anuncia.</p></div>
+      <div class="step"><h3>Proposta</h3><p>O plano por escrito: campanhas, verba sugerida, metas e riscos.</p></div>
+      <div class="step"><h3>Implantação</h3><p>Conta no seu nome, rastreamento instalado e anúncios aprovados por você.</p></div>
+      <div class="step"><h3>Otimização</h3><p>Ajustes toda semana e relatório mensal com contatos gerados e custo por contato.</p></div>
     </div>
   </div>
 </section>
 
 <section id="duvidas" class="alt faq">
   <div class="wrap">
-    <h2>Dúvidas frequentes</h2>
+    <p class="kicker">Dúvidas frequentes</p>
+    <h2>Antes de começar</h2>
     <details><summary>Quanto preciso investir nos anúncios?</summary><p>Recomendo a partir de R$ 1.000 por mês, pagos direto ao Google. Com menos que isso, o anúncio aparece pouco e o resultado demora. No diagnóstico eu mostro quanto custa o clique no seu ramo e na sua região.</p></details>
     <details><summary>Em quanto tempo aparecem resultados?</summary><p>Os anúncios aparecem no mesmo dia em que são aprovados. O primeiro mês é de aprendizado; os resultados costumam ficar estáveis a partir do segundo ou terceiro mês.</p></details>
     <details><summary>Você garante resultado?</summary><p>Não. Ninguém pode garantir resultado em Google Ads, e desconfie de quem garante. O que eu garanto é trabalho semanal, transparência e números reais no relatório.</p></details>
@@ -204,7 +260,7 @@ footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;b
     <div>
       <h2>Vamos ver quanto o Google pode trazer para o seu negócio?</h2>
       <p>Me conte seu ramo e sua região. Em até 1 dia útil eu te mando um diagnóstico gratuito, sem compromisso.</p>
-      <a class="btn dark" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Pedir diagnóstico pelo WhatsApp</a>
+      <a class="btn yellow" href="https://wa.me/5511948621878?text=Oi%20Jo%C3%A3o%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20de%20Google%20Ads" target="_blank" rel="noopener">Pedir diagnóstico pelo WhatsApp</a>
     </div>
     <ul class="clist">
       <li>WhatsApp: <a href="https://wa.me/5511948621878" target="_blank" rel="noopener">(11) 94862-1878</a></li>
@@ -215,6 +271,6 @@ footer{background:var(--deep);color:#8a8a8a;font-size:14px;padding:20px 0 32px;b
   </div>
 </section>
 </main>
-<footer><div class="wrap">João Ferreira · Gestão de Google Ads · São Paulo</div></footer>
+<footer><div class="wrap">João Ferreira · Gestão de Google Ads · São Paulo. Google Ads é uma marca do Google LLC; este site não é afiliado ao Google.</div></footer>
 </body>
 </html>
